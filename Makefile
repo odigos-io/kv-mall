@@ -1,5 +1,5 @@
 PROJECT_DIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
-REGISTRY := us-central1-docker.pkg.dev/odigos-cloud/components
+REGISTRY := us-central1-docker.pkg.dev/odigos-cloud/components-private
 
 .PHONY: generate-webapp
 generate-webapp:
